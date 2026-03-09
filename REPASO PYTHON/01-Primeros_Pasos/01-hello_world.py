@@ -1,0 +1,6 @@
+print("Hola Mundo")
+print("Hello World")
+print(123)
+print(1.23)
+print(True)
+print(None)
