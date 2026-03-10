@@ -1,0 +1,15 @@
+# in
+
+# not in
+
+print(9 in range (1,10)) # rango del 1 al 9 True
+print(0 in range (1,10)) # False
+
+fruits = ["manzana", "banana", "naranja"]
+print("Fresa" in fruits) # False
+print("mango" not in fruits) # True
+
+sentence = "quiero aprender python java javascript"
+print("python" in sentence) # True
+print("ruby" not in sentence) # True
+print("java" not in sentence) # Fakse

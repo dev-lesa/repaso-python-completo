@@ -1,0 +1,20 @@
+# == equal o igualdad
+
+print(1 == 1) # True
+print(1 == 2) # False
+print(True== 1) # True
+print(False == 0) # True
+print("" == False) # False  en python el string vacio no es igual a False, aunque ambos son considerados Falsey, no son iguales
+print([] == False) # False  en python la lista vacia no es igual a False
+print(None == False) # False  en python None no es igual a False, aunque ambos son considerados Falsey, no son iguales
+print(None == None) # True # en python None es igual a None, es un singleton
+
+list1 = []
+list2 = []
+print(list1 == list2) # True  en python dos listas vacias son iguales, aunque son objetos diferentes en memoria, tienen el mismo contenido
+
+# is compara en memoria, es decir, si dos variables apuntan al mismo objeto en memoria
+print(1 is 1) # True  en python los enteros pequeños son internados
+print(list1 is list2) # False  en python dos listas vacias son objetos diferentes
+num = 1
+print(num is 1) # True  en python los enteros pequeños son internados

@@ -1,0 +1,14 @@
+# if - else en una sola linea
+
+is_student = True
+
+#if is_student:
+#    print("Obtén tu licencia de estudiante")
+#else:
+#    print("Obtén tu licencia normal")
+    
+    
+    
+#True if condicion else False
+get_license = "licencia de estudiante" if is_student else "licencia normal"
+print(get_license)

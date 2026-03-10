@@ -1,0 +1,13 @@
+# corto circuito
+# OR
+True or print("esto no se va a ejecutar") # True
+False or print("esto se va a ejecutar") # esto se va a ejecutar
+
+# AND
+True and print("esto se va a ejecutar") # esto se va a ejecutar
+False and print("esto no se va a ejecutar") # esto no se va a ejecutar
+
+name = None
+#print(name.upper())
+
+print(name and name.upper()) # None

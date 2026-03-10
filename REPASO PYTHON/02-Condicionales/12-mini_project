@@ -1,0 +1,26 @@
+# Instrucciones:
+# Crearás un programa de evaluación de candidatos potenciales con conocimientos en Python para RH.
+# Obtendrás el nombre, años de experiencia y habilidades.
+
+# Evaluarás:
+# * Si el candidato sabe Python/Django, tiene +3 años de experiencia: Candidato Optimo.
+# * Si el candidato sabe Python/Django, tiene +1 año de experiencia : Buen candidato.
+# * Si el candidato sabe Python/Django: Posible candidato
+# * Si el candidato no sabe Python: No optimo, se guardará CV
+
+# Consejo: Ocupa los metodos .split()
+
+name= input("¿Cuál es tu nombre? ")
+experience = int(input("¿Cuántos años de experiencia tienes? "))
+skills = input("¿Cuáles son tus habilidades? (separa por comas) ")
+skills_list = skills.split(",") 
+
+if "Python" in skills_list or "Django" in skills_list:
+    if experience > 3:
+        print("Candidato Optimo")
+    elif experience > 1:
+        print("Buen candidato")
+    else:
+        print("Posible candidato")
+else:
+    print("No optimo, se guardará CV")

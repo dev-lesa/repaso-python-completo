@@ -1,0 +1,27 @@
+# igualdad ==
+print(1 == 1) # True
+print(1 == 2) # False
+print("hola" == "hola") # True
+print("hola" == "Hola") # False
+
+# desigualdad !=
+print(1 != 1) # False
+print(1 != 2) # True
+
+# mayor que >
+print(2 > 1) # True
+print(1 > 2) # False
+
+# menor que <
+print(1 < 2) # True
+print(2 < 1) # False
+
+# mayor o igual que >=
+print(2 >= 1) # True
+print(1 >= 2) # False
+print(1 >= 1) # True
+
+# menor o igual que <=
+print(1 <= 2) # True
+print(2 <= 1) # False
+print(1 <= 1) # True

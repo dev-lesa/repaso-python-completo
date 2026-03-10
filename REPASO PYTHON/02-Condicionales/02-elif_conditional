@@ -1,0 +1,11 @@
+is_old = False
+is_licenced = True
+
+if is_old :
+    print("Puedes manejar por ser mayor de edad")
+elif is_licenced:
+    print("Puedes manejar por tener licencia")
+elif True:
+    pass # el pass es una palabra reservada que se usa para indicar que no se va a ejecutar nada, pero se necesita una sentencia para que el codigo no de error, es como un placeholder
+else:
+    print("No puedes manejar por ser menor de edad o porque no tienes licencia")
