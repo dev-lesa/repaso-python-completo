@@ -12,15 +12,15 @@
 
 name= input("¿Cuál es tu nombre? ")
 experience = int(input("¿Cuántos años de experiencia tienes? "))
-skills = input("¿Cuáles son tus habilidades? (separa por comas) ")
-skills_list = skills.split(",") 
+skills = input("¿Cuáles son tus habilidades? (separa por comas) ").split(",") 
+result = ""
 
-if "Python" in skills_list or "Django" in skills_list:
-    if experience > 3:
-        print("Candidato Optimo")
-    elif experience > 1:
-        print("Buen candidato")
+if "Python" in skills or "Django" in skills:
+    if experience >= 3:
+        result = "Candidato Optimo"
+    elif experience >= 1:
+        result = "Buen candidato"
     else:
-        print("Posible candidato")
+        result = "Posible candidato"
 else:
-    print("No optimo, se guardará CV")
+    result = "No optimo, se guardará CV"
